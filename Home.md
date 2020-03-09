@@ -1,1 +1,1 @@
-Welcome to the quantum-box wiki!
+[Proposal](Proposal.md)
